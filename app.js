@@ -1,7 +1,7 @@
 (function(){
 "use strict";
 /* ============ Configuração ============ */
-const APP_VERSION = 2; // ao publicar: aumente aqui, em version.json e VERSAO no sw.js
+const APP_VERSION = 3; // ao publicar: aumente aqui, em version.json e VERSAO no sw.js
 const CFG = window.TAREFAS_CONFIG || {};
 const API = (CFG.supabaseUrl || "").replace(/\/+$/, "");
 const KEY = CFG.supabaseKey || "";
